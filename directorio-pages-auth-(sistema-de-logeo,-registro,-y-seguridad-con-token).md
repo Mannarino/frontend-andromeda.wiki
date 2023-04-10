@@ -21,3 +21,8 @@ chequear si un email esta disponible para la creacion de un usuario, y obtener l
 en el **componente de login** envio los datos capturados en el formulario de login, al servidor a traves de un servicio, si la respeusta es satisfactoria cuando el perfil del uruario que me llega como respuesta, y tambien el token, **guardo en el localstorage**, y redirigo a la pagina home, 
 uso los servicios LoginService y HanldeTokens
 en este componente tambien muestro diferentes mensajes en caso de error de logueo, o de tiempo de espera hasta que llege la respeusta del servidor, tambien como detalle programe la escucha del ultimo input de texto, q uba vezingresa escucho si el usuario apriete la tecla enter, de esta manera tambien se envia el formulario al igual que si le da click al boton enviar.
+
+esta seccion usara estos servicios:
+1. _user.service_  tiene la funcionalidad para comunciarse con la api rest para crear un usuario , obtener toda la lista de usuarios, chequear que un email este disponible para los usuariso cuando se registren
+2. _login.service _ tiene la funcionaldiad para enviar lso datos del formulario a laapi rest para realizar un logueo, tambien tiene funcionaldiad para guardar en el localstorage la respuesta en el localstorage que llega del servidor en caso de logueo exitoso, esto seria el perfil del usuario, y tiene metodos para tambien borrar este perfil, y tambien para obtenerlo.
+3. _handle-tokens_ tiene la funcionaldiad para guardar , obtener y remover el token en el localstorage
