@@ -3,7 +3,7 @@ directorio pages-auth (sistema de logeo, registro, y seguridad con token)
 
 cosas de este directorio:
 
- ** hice un sistema de autenticacion, con login y registro**
+#  ** hice un sistema de autenticacion, con login y registro**
      en el frontend, en el **directorio pages-auth**
 
 hay dos componentes, el de login y el de registro, ambos componentes capturan la informacion a traves de formularios reactivos
