@@ -24,5 +24,5 @@ en este componente tambien muestro diferentes mensajes en caso de error de logue
 
 esta seccion usara estos servicios:
 1. _user.service_  tiene la funcionalidad para comunciarse con la api rest para crear un usuario , obtener toda la lista de usuarios, chequear que un email este disponible para los usuariso cuando se registren
-2. _login.service _ tiene la funcionaldiad para enviar lso datos del formulario a laapi rest para realizar un logueo, tambien tiene funcionaldiad para guardar en el localstorage la respuesta en el localstorage que llega del servidor en caso de logueo exitoso, esto seria el perfil del usuario, y tiene metodos para tambien borrar este perfil, y tambien para obtenerlo.
+2. _login.service_ tiene la funcionaldiad para enviar lso datos del formulario a laapi rest para realizar un logueo, tambien tiene funcionaldiad para guardar en el localstorage la respuesta en el localstorage que llega del servidor en caso de logueo exitoso, esto seria el perfil del usuario, y tiene metodos para tambien borrar este perfil, y tambien para obtenerlo.
 3. _handle-tokens_ tiene la funcionaldiad para guardar , obtener y remover el token en el localstorage
