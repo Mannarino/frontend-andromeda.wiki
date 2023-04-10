@@ -16,3 +16,4 @@ Retomando el router-outlet que esta en este componente, por defecto cuando se ab
 con estos tresserivicio obtengo la data, o sea el token, la membresia para hacer el request para obtener la lista de gente.
 
 Este comoponente show-people tiene como componente hijo un comopoente llamado pagination, q tiene la logica para hacer una paginacion
+este componente pagination debe recibir por input del padre, el numero de elementos que tiene la api rest en la categoria people, para asi armar la cantidad adecuada de botones de paginacion.
