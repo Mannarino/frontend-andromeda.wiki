@@ -7,6 +7,6 @@ Para mostrar esos condicionales el componente debe recuperar el perfil guardado 
 
 y luego un router outlet para desplegar las vistas
 
----- hasta aqui el componente home.component-------------------------------
+-------------------------------- hasta aqui el componente home.component-------------------------------
 
 , por defecto cuando se abre la pagina home se carga la vista del compomente show-people (este componente tambien Para mostrar esos condicionales el componente debe recuperar el perfil guardado en el localstorage, para ello se usa el servicio de Logiservice que tiene los metodos para obtener el perfil.se encuentra en este directorio)
